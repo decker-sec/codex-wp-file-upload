@@ -1,0 +1,9 @@
+<!--  -->
+<div class="wfu-releasenotes-container">
+	<span><strong>Version 5.1.8</strong> is a minor security update that fixes an SQL injection issue.<br /><br />
+	Please note that since version 5.0.0 the plugin name has changed to <strong>Iptanus File Upload</strong>. This is just a rebranding. The plugin continues working as before.<br /><br />
+	For more details about this version's changes please visit the <strong>Release Notes</strong> of the plugin's </span>
+	<a href="http://www.iptanus.com/wordpress-plugins/wordpress-file-upload/">support page</a><span>.</span>
+</div>
+<!--  -->
+<!--  -->
